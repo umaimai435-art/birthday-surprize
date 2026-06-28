@@ -1,0 +1,143 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#1A1A1A;
+  color:white;
+}
+
+section{
+  padding:80px 10%;
+}
+
+h1,h2{
+  color:#FFD700;
+  text-align:center;
+  margin-bottom:30px;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  justify-content:center;
+  list-style:none;
+  padding:15px;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+#home{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:radial-gradient(circle,#C1121F,#1A1A1A);
+}
+
+.hero button{
+  margin-top:20px;
+  padding:15px 30px;
+  border-radius:25px;
+  background:linear-gradient(45deg,#FFD700,#C1121F);
+  border:none;
+  font-size:16px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.08);
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+}
+
+.memory{
+  perspective:1000px;
+}
+
+.inner{
+  height:140px;
+  transform-style:preserve-3d;
+  transition:0.8s;
+}
+
+.memory:hover .inner{
+  transform:rotateY(180deg);
+}
+
+.front,.back{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:15px;
+  backface-visibility:hidden;
+}
+
+.front{background:#C1121F;}
+.back{
+  background:#FFD700;
+  color:black;
+  transform:rotateY(180deg);
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+.countdown{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.countdown div{
+  background:#C1121F;
+  padding:20px;
+  border-radius:15px;
+  min-width:100px;
+}
+
+footer{
+  background:black;
+  text-align:center;
+  padding:25px;
+}
